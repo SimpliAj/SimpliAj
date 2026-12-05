@@ -10,7 +10,7 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://reptileex.xyz"><img src="assets/app-reptileex-v2.svg" alt="ReptileEx" width="100%" /></a></td>
+<td width="50%"><a href="https://reptileex.xyz"><img src="assets/app-reptileex-v3.svg" alt="ReptileEx" width="100%" /></a></td>
 <td width="50%"><a href="https://www.gpackfarm.xyz"><img src="assets/app-team-g-v2.svg" alt="Team G" width="100%" /></a></td>
 </tr>
 <tr>
