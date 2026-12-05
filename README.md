@@ -19,10 +19,7 @@
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/SimpliAj/QuestHunter"><img src="assets/app-questhunter.svg" alt="QuestHunter" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/SimpliAj/HELPER-TCGP"><img src="assets/app-helper-tcgp.svg" alt="HELPER-TCGP" width="100%" /></a></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><a href="https://github.com/SimpliAj/DeskManager"><img src="assets/app-deskmanager.svg" alt="DeskManager" width="50%" /></a></td>
+<td width="50%"><a href="https://github.com/SimpliAj/DeskManager"><img src="assets/app-deskmanager.svg" alt="DeskManager" width="100%" /></a></td>
 </tr>
 </table>
 
@@ -33,7 +30,7 @@
 
 | Folder | Repos |
 |---|---|
-| `automation/` | [QuestPhantom](https://github.com/SimpliAj/QuestPhantom) · [QuestPhantomGUI](https://github.com/SimpliAj/QuestPhantomGUI) · [CFX-Status-BOT](https://github.com/SimpliAj/CFX-Status-BOT) · [BotMonitor](https://github.com/SimpliAj/BotMonitor) · [personal-kwp](https://github.com/SimpliAj/personal-kwp) · [InstaHashBot](https://github.com/SimpliAj/InstaHashBot) · [PiBellBot](https://github.com/SimpliAj/PiBellBot) |
+| `automation/` | [HELPER-TCGP](https://github.com/SimpliAj/HELPER-TCGP) · [QuestPhantom](https://github.com/SimpliAj/QuestPhantom) · [QuestPhantomGUI](https://github.com/SimpliAj/QuestPhantomGUI) · [CFX-Status-BOT](https://github.com/SimpliAj/CFX-Status-BOT) · [BotMonitor](https://github.com/SimpliAj/BotMonitor) · [personal-kwp](https://github.com/SimpliAj/personal-kwp) · [InstaHashBot](https://github.com/SimpliAj/InstaHashBot) · [PiBellBot](https://github.com/SimpliAj/PiBellBot) |
 | `tools/` | [claude-account-switcher](https://github.com/SimpliAj/claude-account-switcher) · [DiscordQuickLogin](https://github.com/SimpliAj/DiscordQuickLogin) · [SteamBuddy](https://github.com/SimpliAj/SteamBuddy) · [KeyForge](https://github.com/SimpliAj/KeyForge) · [AmethystItems](https://github.com/SimpliAj/AmethystItems) · [SAJ_Installer](https://github.com/SimpliAj/SAJ_Installer) |
 | `fivem/` | [saj_backup](https://github.com/SimpliAj/saj_backup) · [saj_morphin](https://github.com/SimpliAj/saj_morphin) · [saj_tuev](https://github.com/SimpliAj/saj_tuev) · [saj_richpresence](https://github.com/SimpliAj/saj_richpresence) · [saj_testkit](https://github.com/SimpliAj/saj_testkit) · [saj_sperrzone](https://github.com/SimpliAj/saj_sperrzone) |
 
