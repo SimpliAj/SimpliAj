@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://simpliaj.xyz"><img src="assets/header.svg" alt="simpliaj@simpliOS: full stack · devops · security · bots" width="100%" /></a>
+<a href="https://simpliaj.xyz"><img src="assets/header-v2.svg" alt="simpliaj@simpliOS: full stack · devops · security · bots" width="100%" /></a>
 
 <a href="https://simpliaj.xyz"><img src="https://img.shields.io/badge/simpliaj.xyz-portfolio-ff8a3d?style=flat-square&labelColor=111319" /></a> <a href="https://reptileex.xyz"><img src="https://img.shields.io/badge/ReptileEx-live_app-5cc8ff?style=flat-square&labelColor=111319" /></a> <a href="https://www.gpackfarm.xyz"><img src="https://img.shields.io/badge/Team_G-gpackfarm.xyz-ffb36b?style=flat-square&labelColor=111319" /></a> <img src="https://komarev.com/ghpvc/?username=SimpliAj&style=flat-square&color=a98bff&label=profile+views" />
 
@@ -10,16 +10,16 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://reptileex.xyz"><img src="assets/app-reptileex.svg" alt="ReptileEx" width="100%" /></a></td>
-<td width="50%"><a href="https://www.gpackfarm.xyz"><img src="assets/app-team-g.svg" alt="Team G" width="100%" /></a></td>
+<td width="50%"><a href="https://reptileex.xyz"><img src="assets/app-reptileex-v2.svg" alt="ReptileEx" width="100%" /></a></td>
+<td width="50%"><a href="https://www.gpackfarm.xyz"><img src="assets/app-team-g-v2.svg" alt="Team G" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/SimpliAj/TwitchDropsMiner"><img src="assets/app-twitchdropsminer.svg" alt="TwitchDropsMiner" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/SimpliAj/DragonBot"><img src="assets/app-dragonbot.svg" alt="DragonBot" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/SimpliAj/TwitchDropsMiner"><img src="assets/app-twitchdropsminer-v2.svg" alt="TwitchDropsMiner" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/SimpliAj/DragonBot"><img src="assets/app-dragonbot-v2.svg" alt="DragonBot" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/SimpliAj/QuestHunter"><img src="assets/app-questhunter.svg" alt="QuestHunter" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/SimpliAj/DeskManager"><img src="assets/app-deskmanager.svg" alt="DeskManager" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/SimpliAj/QuestHunter"><img src="assets/app-questhunter-v2.svg" alt="QuestHunter" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/SimpliAj/DeskManager"><img src="assets/app-deskmanager-v2.svg" alt="DeskManager" width="100%" /></a></td>
 </tr>
 </table>
 
@@ -53,4 +53,4 @@
 
 <br>
 
-<a href="https://simpliaj.xyz"><img src="assets/taskbar.svg" alt="simpliOS taskbar: open simpliaj.xyz" width="100%" /></a>
+<a href="https://simpliaj.xyz"><img src="assets/taskbar-v2.svg" alt="simpliOS taskbar: open simpliaj.xyz" width="100%" /></a>
